@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /*1*/
+.navbar-brand img{
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .brand-title{
+            font-family: cursive;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .nav-link{
+            font-size: 20px;
+            font-weight: 500;
+            margin: 0 12px;
+        }
+        .nav-link.active{
+            color: #e9c91f !important;
+        }
+        .search-box{
+            width: 350px;
+        }
+        .profile-img{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        @media(max-width: 992px){
+            .search-box{
+                width: 100%;
+                margin-top: 15px;
+            }
+        }
+        /*2*/
+.blog-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.blog-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.blog-images {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    border: 1px solid #ccc;
+    overflow: hidden;
+    width: 90%;
+    margin: auto;
+}
+
+.blog-images img {
+    width: 25%;
+    height: 250px;
+    object-fit: cover;
+    border-right: 1px solid #ccc;
+    transition: transform 0.3s ease;
+}
+
+.blog-images img:last-child {
+    border-right: none;
+}
+
+/* Hover Zoom (Optional) */
+.blog-images img:hover {
+    transform: scale(1.03);
+}
+/*3*/
+.blog-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.blog-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.blog-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #e2b300;
+    margin-bottom: 15px;
+}
+
+.blog-desc {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    font-size: 18px;
+    color: #ff5b2e;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.blog-image {
+    width: 260px;
+    height: 260px;
+    background-color: #e2b300;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+/*4*/
+.gallery-container {
+    width: 95%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* Top two images side-by-side */
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.top-row img {
+    width: 48%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Center single image */
+.bottom-row {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.bottom-row img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .top-row img {
+        width: 100%;
+    }
+
+    .bottom-row img {
+        width: 80%;
+    }
+}
+/*7*/
+.footer {
+  background: #e6b400;
+  padding: 40px 20px;
+  color: #000;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.footer-logo img {
+  width: 220px;
+  height: auto;
+}
+
+.brand-name {
+  margin-top: 10px;
+  font-size: 22px;
+  font-family: cursive;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.footer-col p {
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.footer-col p:hover {
+  text-decoration: underline;
+}
+
+.footer-social i {
+  font-size: 28px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+/* Bottom Section */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+.footer-bottom a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 950px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+    </style>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white p-3">
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <div class="d-flex align-items-center">
+            <a class="navbar-brand" href="#">
+                <img src="Frame 427318985.png" alt="">
+            </a>
+            <h3 class="brand-title">VibeyGiftsy</h3>
+        </div>
+
+        <!-- Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+                <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="Categories.html">Categories</a></li>
+                <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link active" href="Blogs.html">Blogs</a></li>
+                <li class="nav-item"><a class="nav-link" href="Contact us.html">Contact us</a></li>
+                <li class="nav-item"><a class="nav-link" href="About us.html">About us</a></li>
+            </ul>
+
+            <!-- Search + Icons -->
+            <div class="d-lg-flex align-items-center gap-3">
+
+                <!-- Search -->
+                <form class="d-flex search-box">
+                    <input class="form-control border-warning" type="search" placeholder="Search">
+                    <button class="btn border-warning" type="submit">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </form>
+
+                <!-- Icons + Profile -->
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+                    <i class="bi bi-heart fs-4"></i>
+                    <i class="bi bi-cart fs-4"></i>
+                    <i class="bi bi-bell fs-4"></i>
+
+                    <img src="Photo by Clem Onojeghuo.png" class="profile-img" alt="">
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- Bootstrap + Icons -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<section class="blog-section">
+    <h2>Gifting Inspiration Blog</h2>
+
+    <div class="blog-images">
+        <img src="image 59.png" alt="Gift Box">
+        <img src="image 32.png" alt="Couple Gift">
+        <img src="image 60.png" alt="Family Gift">
+        <img src="image 61.png" alt="Kids Gift Dad">
+    </div>
+</section>
+
+<section class="blog-wrapper">
+
+    <!-- Left Text Section -->
+    <div class="blog-text">
+        <h2 class="blog-title">Ultimate Holiday Gift Guide 2025: 50+ Ideas for Everyone</h2>
+
+        <p class="blog-desc">
+            The holiday season is here, and finding the perfect gift can feel overwhelming. 
+            Whether you're shopping for family, friends, or colleagues, our comprehensive 
+            guide has something special for everyone on your list. <br>
+            Holiday Gifts Gift Guide
+        </p>
+
+        <a href="#" class="read-more">Read More →</a>
+    </div>
+
+    <!-- Right Image Section -->
+    <div class="blog-image"></div>
+
+</section>
+
+<div class="gallery-container">
+
+    <!-- TOP TWO IMAGES -->
+    <div class="top-row">
+        <img src="image 62.png" alt="Gift 1">
+        <img src="image 37.png" alt="Gift 2">
+    </div>
+
+    <!-- CENTER IMAGE -->
+    <div class="bottom-row">
+        <img src="image 38.png" alt="Gift Money Box">
+    </div>
+
+</div>
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo Section -->
+    <div class="footer-logo">
+      <img src="Frame 427318985.png" alt="logo">
+      <h3 class="brand-name">VibeyGifty</h3>
+    </div>
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <p>My Account</p>
+      <p>Checkup</p>
+      <p>FAQ</p>
+      <p>Return</p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <p>About us</p>
+      <p>Blogs</p>
+      <p>Contact us</p>
+      <p>Career</p>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <p>Privacy</p>
+      <p>Terms & Condition</p>
+      <p>Customer Feed back</p>
+    </div>
+
+    <!-- Column 4 Contact Info -->
+    <div class="footer-col">
+      <p><strong>Mobile:</strong> 123-456-789</p>
+      <p><strong>Email:</strong> Vibeygif@gmail.com</p>
+      <p><strong>Address:</strong> 12,,north city-001</p>
+
+      <div class="footer-social">
+        <i class="fab fa-whatsapp"></i>
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    © 2025 Giftery. co. All rights reserved. <br>
+    <a href="#">Terms & Conditions</a> | 
+    <a href="#">Privacy Policy</a>
+  </div>
+</footer>
+    
+</body>
+</html>

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /*1*/
+.navbar-brand img{
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .brand-title{
+            font-family: cursive;
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        .nav-link{
+            font-size: 20px;
+            font-weight: 500;
+            margin: 0 12px;
+        }
+        .nav-link.active{
+            color: #e9c91f !important;
+        }
+        .search-box{
+            width: 350px;
+        }
+        .profile-img{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        @media(max-width: 992px){
+            .search-box{
+                width: 100%;
+                margin-top: 15px;
+            }
+        }
+/*2*/
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background: #fff;
+}
+
+.title {
+  font-size: 34px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.contact-container {
+  display: flex;
+  width: 90%;
+  margin: 30px auto;
+  border: 1px solid #e3e3e3;
+}
+
+.contact-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-image {
+  width: 35%;
+}
+
+.contact-text-box {
+  width: 65%;
+  background: #e3b717;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.main-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+  max-width: 85%;
+  text-align: left;
+}
+
+.desc {
+  width: 85%;
+  margin: 20px auto;
+  font-size: 28px;
+  line-height: 32px;
+  color: #222;
+}
+
+.arrow-box {
+  margin-top: 15px;
+}
+
+.arrow-btn {
+  font-size: 18px;
+  padding: 8px 15px;
+  cursor: pointer;
+  border: none;
+  background: #222;
+  color: white;
+  border-radius: 5px;
+  margin: 0 5px;
+}
+
+.connect {
+  color: #e3b717;
+  font-size: 26px;
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .contact-container {
+      flex-direction: column;
+  }
+
+  .contact-image, 
+  .contact-text-box {
+      width: 100%;
+  }
+
+  .main-text {
+      text-align: center;
+  }
+}
+/*3*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+    background: #fff;
+}
+
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-box {
+    width: 30%;
+    min-width: 260px;
+}
+
+.contact-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+h3 {
+    margin: 5px 0 15px;
+    color: #c9a300; /* Yellow Heading */
+}
+
+p {
+    margin: 5px 0;
+}
+
+.social-icons a {
+    font-size: 30px;
+    margin-right: 15px;
+    color: #007aff;
+}
+
+.social-links {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.social-links span {
+    margin: 0 5px;
+}
+/*4*/
+.footer {
+  background: #e6b400;
+  padding: 40px 20px;
+  color: #000;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.footer-logo img {
+  width: 220px;
+  height: auto;
+}
+
+.brand-name {
+  margin-top: 10px;
+  font-size: 22px;
+  font-family: cursive;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.footer-col p {
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.footer-col p:hover {
+  text-decoration: underline;
+}
+
+.footer-social i {
+  font-size: 28px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+/* Bottom Section */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+.footer-bottom a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 950px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+    </style>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white p-3">
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <div class="d-flex align-items-center">
+            <a class="navbar-brand" href="#">
+                <img src="Frame 427318985.png" alt="">
+            </a>
+            <h3 class="brand-title">VibeyGiftsy</h3>
+        </div>
+
+        <!-- Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+                <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="Categories.html">Categories</a></li>
+                <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="Blogs.html">Blogs</a></li>
+                <li class="nav-item"><a class="nav-link acive" href="Contact us.html">Contact us</a></li>
+                <li class="nav-item"><a class="nav-link" href="About us.html">About us</a></li>
+            </ul>
+
+            <!-- Search + Icons -->
+            <div class="d-lg-flex align-items-center gap-3">
+
+                <!-- Search -->
+                <form class="d-flex search-box">
+                    <input class="form-control border-warning" type="search" placeholder="Search">
+                    <button class="btn border-warning" type="submit">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </form>
+
+                <!-- Icons + Profile -->
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+                    <i class="bi bi-heart fs-4"></i>
+                    <i class="bi bi-cart fs-4"></i>
+                    <i class="bi bi-bell fs-4"></i>
+
+                    <img src="Photo by Clem Onojeghuo.png" class="profile-img" alt="">
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- Bootstrap + Icons -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<h1 class="title">Contact us</h1>
+
+<div class="contact-container">
+    <div class="contact-image">
+        <img src="image 44.png" alt="Support Team">
+    </div>
+
+    <div class="contact-text-box">
+        <p class="main-text">
+            We’re here to help you with your gifting needs, questions, or special requests.
+        </p>
+    </div>
+</div>
+
+<p class="desc">
+    We’re here to help you with your gifting needs, questions, or special requests. Whether you’re
+    tracking an order, need help choosing the perfect gift, or want something custom-made — we’d
+    love to hear from you!
+</p><br><br>
+
+<div class="contact-section">
+
+    <!-- Call Us -->
+    <div class="contact-box">
+        <i class="fa-solid fa-phone contact-icon"></i>
+        <h3>Call Us</h3>
+        <p>General Inquiries: +1 (800) 555-CATZ</p>
+        <p>Adoption Support: +1 (800) 555-PAWS</p>
+    </div>
+
+    <!-- Email Us -->
+    <div class="contact-box">
+        <i class="fa-solid fa-envelope contact-icon"></i>
+        <h3>Email Us</h3>
+        <p>General: info@Vibeygifty.com</p>
+    </div>
+
+    <!-- Social Media -->
+    <div class="contact-box">
+        <h3>Connect with us</h3>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+        <div class="social-links">
+            <span>[Facebook]</span> |
+            <span>[Instagram]</span> |
+            <span>[Twitter]</span> |
+            <span>[YouTube]</span>
+        </div>
+    </div>
+
+</div>
+   
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo Section -->
+    <div class="footer-logo">
+      <img src="Frame 427318985.png" alt="logo">
+      <h3 class="brand-name">VibeyGifty</h3>
+    </div>
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <p>My Account</p>
+      <p>Checkup</p>
+      <p>FAQ</p>
+      <p>Return</p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <p>About us</p>
+      <p>Blogs</p>
+      <p>Contact us</p>
+      <p>Career</p>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <p>Privacy</p>
+      <p>Terms & Condition</p>
+      <p>Customer Feed back</p>
+    </div>
+
+    <!-- Column 4 Contact Info -->
+    <div class="footer-col">
+      <p><strong>Mobile:</strong> 123-456-789</p>
+      <p><strong>Email:</strong> Vibeygif@gmail.com</p>
+      <p><strong>Address:</strong> 12,,north city-001</p>
+
+      <div class="footer-social">
+        <i class="fab fa-whatsapp"></i>
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    © 2025 Giftery. co. All rights reserved. <br>
+    <a href="#">Terms & Conditions</a> | 
+    <a href="#">Privacy Policy</a>
+  </div>
+</footer>
+    
+</body>
+</html>
